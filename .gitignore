@@ -44,3 +44,9 @@ API_KEYS*
 **.project
 **/.settings
 **.classpath
+
+# FurrGram secrets
+API_KEYS
+*.jks
+*.keystore
+keystore.b64

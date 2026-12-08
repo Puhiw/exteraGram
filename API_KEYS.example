@@ -1,0 +1,9 @@
+# Шаблон. Настоящий файл API_KEYS создаётся в CI из секретов и не коммитится.
+
+APP_ID = 123456
+APP_HASH = "0123456789abcdef0123456789abcdef"
+MAPS_V2_API = none
+
+SIGNING_KEY_PASSWORD = your-key-password
+SIGNING_KEY_ALIAS = furrgram
+SIGNING_KEY_STORE_PASSWORD = your-store-password
